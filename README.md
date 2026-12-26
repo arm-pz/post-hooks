@@ -41,7 +41,7 @@ A worked example with real checker output is in [`references/examples.md`](refer
 
 ## What it does not do
 
-- Write whole posts, threads or content packs: use `platform-content`, or `x-client-calendar` for an X calendar.
+- Write whole posts, threads, calendars or content packs: use `platform-content`.
 - Draft the X post and reply that asks for stars on a repo: use `x-growth-post`.
 - Write sales page or ad headlines: use `sales-copy`.
 - Edit prose in general: use `wordsmith`.

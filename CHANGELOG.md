@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-26)
+
+- Calendars now hand off to `platform-content`. The old target, `x-client-calendar`, is not published. Trigger case 10 updated to match, judged from the descriptions.
+
 ## 0.1.0 (2026-12-17)
 
 - Initial release. Writes about 10 hook variants for posts, threads, LinkedIn posts and newsletter intros, scores each on five checks (mirror the reader, let them half-guess, one surprise, exact numbers, readable in one breath), and picks the one that passes all five, with a scorecard. Never invents numbers, results or stories; never posts.
